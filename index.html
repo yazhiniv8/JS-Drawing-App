@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawly - Drawing Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🎨 Yazhini's Drawing place</h2>
+        <p>Your Creative Space ✨</p>
+    </header>
+
+    <main>
+        <div class="intro">
+            <h1>Let Your Creativity Flow!</h1>
+            <p>Pick your tools, choose your colors and create something beautiful.</p>
+        </div>
+
+        <div class="workspace">
+
+            <aside class="toolbar">
+                <h2>Drawing Tools</h2>
+
+                <h4>Choose Shape</h4>
+
+                <div class="tools">
+                    <button class="tool active" data-tool="freehand">✏️ Free Draw</button>
+                    <button class="tool" data-tool="line">📏 Line</button>
+                    <button class="tool" data-tool="rectangle">▭ Rectangle</button>
+                    <button class="tool" data-tool="circle">◯ Circle</button>
+                </div>
+
+                <h4>Drawing Color</h4>
+                <input type="color" id="color" value="#8b5cf6">
+
+                <h4>Brush Size: <span id="sizeValue">5</span>px</h4>
+                <input type="range" id="size" min="1" max="30" value="5">
+
+                <h4>Quick Colors</h4>
+                <div class="colors">
+                    <button data-color="#8b5cf6" style="background:#8b5cf6"></button>
+                    <button data-color="#f472b6" style="background:#f472b6"></button>
+                    <button data-color="#38bdf8" style="background:#38bdf8"></button>
+                    <button data-color="#34d399" style="background:#34d399"></button>
+                    <button data-color="#facc15" style="background:#facc15"></button>
+                    <button data-color="#ef4444" style="background:#ef4444"></button>
+                    <button data-color="#222222" style="background:#222222"></button>
+                </div>
+
+                <div class="actions">
+                    <button id="eraser">🧽 Eraser</button>
+                    <button id="clear">🗑 Clear Canvas</button>
+                    <button id="download">⬇ Download Drawing</button>
+                </div>
+            </aside>
+
+            <section class="canvas-area">
+                <div class="canvas-heading">
+                    <h2>My Canvas</h2>
+                    <span>✦ Create something beautiful</span>
+                </div>
+
+                <canvas id="canvas"></canvas>
+
+                <p>✨ Your imagination has no limits!</p>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        Made with 💜 by Yazhini | Yazhini's drawing place
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
